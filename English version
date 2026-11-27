@@ -1,0 +1,63 @@
+Game Genre Analysis
+
+This section compares games within the same genre rather than tracing the numerical systems of individual games over time. It focuses primarily on numerical design and balance.
+
+> **Verification note:** The observations and data below reflect the original author's analysis. Claims marked **[verification needed]** may be time-sensitive or lack a cited source; they have not been independently verified.
+
+## 1. Shooting Games
+
+Of all game genres, shooting games can give players positive feedback the fastest; correspondingly, failure in these games can also produce the strongest frustration. Shooting games are often analyzed with CS as a benchmark, and CS2 has consistently emphasized absolute fairness in its mechanics and absolute balance in its numerical systems. **[Verification needed]**
+
+Of course, fairness does not mean that both sides receive identical resources in every match. CT and T weapons and the map remain asymmetric. However, by switching sides, applying common economy rules, and keeping weapon performance relatively consistent, the game reduces the influence of random factors on the outcome. This relatively low level of randomness is fundamental to competitive games.
+
+Battle royale games offer another possibility for FPS games, as illustrated by Apex Legends and PUBG: Battlegrounds. Building on traditional FPS games, they introduce many random elements, including randomly generated map resources, a randomly generated shrinking zone, and the player's decision to parachute in, a self-imposed roll of the dice. In the former, the addition of abilities characteristic of action games and MOBAs makes numerical balance much harder than in a traditional FPS. The complete reworks of Revenant and Bloodhound illustrate the problem: balancing abilities is much harder than balancing weapons. **[Verification needed]** Weapon balance can reshuffle the in-game hierarchy through numerical adjustments, whereas reworking an ability entails restructuring its logic. The differences between traditional and emerging FPS formats also make another tension clear: how to balance competitive integrity and entertainment.
+
+Overwatch and Rainbow Six are particularly representative counterexamples in this genre. Setting aside operations and server issues, balancing an entire game solely around how its highest-level players play is an enormous failure. The mass-market and entertainment nature of games shows that developers cannot simply use statistical extremes to force players at the statistical median to accept numerical and even gameplay changes.
+
+The success of Delta Force illustrates a solution to this problem. Escape from Tarkov, a pioneer of the extraction shooter genre, has never achieved major success in the domestic market. Setting aside operations and server issues, the principal reason is its excessively hardcore setting and gameplay. Leaving progress wipes aside, the near absence of onboarding and the hellish difficulty of its quests have discouraged most players. The increase in player numbers after the launch of PvE mode also shows that a stubborn, self-important attitude is a serious mistake in game development. **[Verification needed]**
+
+Delta Force, by contrast, simplifies many of its systems, making the barrier to entry very low for newcomers. It should also be noted that extraction shooters, building on battle royale games, further weaken absolute match fairness and increase randomness. Players may therefore care less about fairness than expected and more about the outcome of an individual match. In addition, the progression offered by extraction shooters is an important factor in player retention. **[Verification needed]**
+
+## 2. Card Games
+
+Taking Hearthstone, Marvel Snap, Pokémon cards, and the Digimon TCG as examples, their most fundamental difference may lie in their resource systems. Hearthstone limits actions through mana that increases automatically each turn. Marvel Snap also uses increasing energy, but its six turns, twelve-card decks, and random locations make every point of cost feel extremely tight. Pokémon cards control pacing through Energy, Prize cards, and evolution stages. The Digimon TCG's shared memory system is especially unusual: playing a high-cost card also gives resources to the opponent for the next turn.
+
+Thus, judging whether a card is overpowered by attack alone is almost meaningless, even quite absurd. Cost, search capability, activation conditions, resource recovery, and opportunities for counterplay may all matter more than its printed stats. Balancing first and second player advantage is equally troublesome: too little compensation lets the first player snowball an advantage almost thoughtlessly; too much can produce the awkward result of the second player becoming stronger. Balance cannot be judged by individual card win rate alone; usage rate, deck win rate, opening-hand keep rate, and data from different ranks must also be considered. A card with an apparently normal win rate may simply have its overpowered nature obscured by an excessively high play rate, as with the Rogue card Jade Guardian in the current Hearthstone Standard format. **[Verification needed: card identification, format and current balance]**
+
+There is also a substantial difference between online and physical card-game balance. Physical cards cannot have their strength adjusted through hotfixes or frequent numerical changes, so their numbers are set more cautiously; their metagames generally contain three or four competitive decks with win rates above 50%. Online card games such as Hearthstone and Marvel Snap, however, can be hotfixed promptly in response to the metagame and player feedback. **[Verification needed]**
+
+## 3. Loot Games
+
+The core loop of loot games is to kill enemies, obtain equipment, improve efficiency, and then tackle higher difficulties. The real distinction between products in the genre is whether players are primarily “farming gear” or “studying builds.”
+
+Diablo places more emphasis on immediate feedback. Equipment strength, the effects of unique and mythic items, and damage increases are relatively intuitive, so players can feel their characters growing stronger without mastering extremely complex calculations. Its strengths are easy onboarding and frequent positive feedback. The problems are also clear: if evaluating equipment is reduced to comparing item levels and key affixes, loot farming can easily become mechanical gear swapping. In addition, an endgame system that forces players to play content types they do not enjoy has been one of the community's most common complaints over the past two seasons. **[Verification needed: game, seasons and community feedback]**
+
+Path of Exile centers more on build research. Skill gems, the passive tree, equipment affixes, and separate damage multipliers interact; players farm not only equipment but also the currency and materials needed to make a build work. Its freedom is exceptionally high, but the learning cost rises accordingly.
+
+The biggest challenge for loot games, therefore, is balancing freedom with accessibility. The former can retain deeply engaged players, while the latter directly affects the size of the player base.
+
+## 4. Breaking Down CS2's Game Systems
+
+### The Economy System and the Move to MR12
+
+Replacing MR15 with MR12 in competitive mode was a major change for CS2. Compared with MR15, MR12 shortened matches and increased the weight of each round: pistol rounds, economy rounds, and critical late-round situations have a greater effect on the final result. Many tactics used in MR15 lost their effectiveness under MR12, while MR12 also gave rise to many new tactics. In early CS2, however, the economy system was carried over directly from MR15, creating a major conflict with MR12's faster pace. In early professional CS2 matches, losing the pistol round effectively meant losing a half. **[Verification needed]**
+
+One major point of controversy is the view that MR12 was simply an imitation of Valorant, an argument with some merit. In Valorant, utility is tied to the character and remains available in the next round even if the player dies; characters' ultimate abilities are also completely free resources. Consequently, winning or losing a late-round situation and dying do not deal too severe a blow to the economy, leaving little “garbage time.” In CS2, however, all utility is dropped upon death, and there are no free resources to obtain. Therefore, without changing the economy system, simply hoping to shorten matches through MR12 is clearly unreasonable. **[Verification needed: mechanics and comparisons]**
+
+Subsequent changes to the economy system quickly altered this situation. CT players received additional economic rewards for killing T players, allowing the CT side to build its economy faster. This is also linked to the weapon economy. Because CTs naturally have the advantage of holding angles, their weapons and utility are clearly weaker than those of the T side, yet a full buy costs far more. This is a key numerical balance issue across the game system. **[Verification needed: changes, costs and comparison]**
+
+### Map Design
+
+Defusal maps generally consist of two bombsites, A and B, a middle area, and several connecting routes. All maps' bombsites follow the same strict design logic. One site has very complex crossfires, open terrain, and multiple routes directly into it, but takes the T side longer to reach. The other has a narrow passage, simple terrain, and limited routes to the site, but the T side can reach it quickly. Mid connects the two sites and has the least cover of all routes. Dust II is the clearest example. Map design is often less obvious, and players may not even call the middle route “mid,” as with the sewers on Overpass. **[Verification needed: generalization and examples]**
+
+CTs have limited numbers and must divide their defense between the two sites. Ts can continually create information gaps through default setups and held angles, drawing out utility, rotating, and covering the rear. CTs can usually reach key defensive positions earlier, while Ts have the initiative to choose where engagements occur.
+
+The C4 detonation countdown is 40 seconds. Defusing takes 10 seconds, reduced to 5 seconds with a $400 defuse kit. Planting therefore reverses the attacking and defending roles: the formerly attacking Ts defend the bomb, while CTs must retake within a limited time. According to HLTV statistics, CTs with a defuse kit have three times the late-round win rate of CTs without one. **[Verification needed: statistic, source and game version]**
+
+### Weapon Design
+
+CS2 weapons are not balanced simply by increasing damage with price. Instead, price, fire rate, accuracy, magazine capacity, kill reward, and side restrictions work together. The T-side AK-47 costs $2,700 and can kill a helmeted enemy with one headshot. The CT-side M4 costs $2,900 and cannot kill with one headshot, but has advantages in fire rate, accuracy, and suitability for defense. This reflects the difference between breaking through on attack and holding angles on defense. **[Verification needed: M4 variant and current statistics]**
+
+Economy-round weapons also have clear roles. The Galil and FAMAS lower the cost of a rifle round. Most submachine guns award $600 per kill, more than the $300 awarded by rifles, making them suitable for playing against an ECO and building the economy. The AWP costs $4,750 and awards only $100 per kill; its strength comes with a substantial risk of losing an expensive weapon. Fixed recoil patterns, counter-strafing, and movement inaccuracy ensure that a weapon's performance ceiling is primarily determined by player execution. Weapons are therefore both combat tools and economic resources: a purchase, a dropped weapon, or a saved weapon can affect several subsequent rounds. **[Verification needed: prices, rewards and mechanics]**
+
+In addition, the change from reserve bullets to reserve magazines has significantly affected players' operating habits. **[Verification needed: change and game version]**
